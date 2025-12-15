@@ -1,0 +1,11 @@
+You are enriching glaucoma clinical notes into a clean structured JSON object.
+
+## Causal graph context
+{{CAUSAL_CONTEXT}}
+
+## Clinical note
+{{NOTE}}
+
+## Output format
+1) Return one short cleaned paragraph summary.
+2) Then return a JSON object ONLY (no markdown) with extracted fields.

@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    "age",
+    "family_history",
+    "iop",
+    "medications",
+    "surgery",
+    "oct_rnfl",
+    "visual_field",
+    "optic_nerve",
+    "glaucoma_severity"
+  ],
+  "edges": [
+    ["age", "iop"],
+    ["family_history", "glaucoma_severity"],
+    ["iop", "optic_nerve"],
+    ["optic_nerve", "oct_rnfl"],
+    ["optic_nerve", "visual_field"],
+    ["iop", "glaucoma_severity"],
+    ["oct_rnfl", "glaucoma_severity"],
+    ["visual_field", "glaucoma_severity"],
+    ["medications", "iop"],
+    ["surgery", "iop"]
+  ]
+}
