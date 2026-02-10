@@ -6,12 +6,17 @@ Minimal Python pipeline that injects a predefined glaucoma causal DAG context in
 
 ```bash
 python3 -m venv .venv
-source .venv/bin/activate //mac
-.venv\Scripts\activate //windows
+#mac
+source .venv/bin/activate
+#windows
+.venv\Scripts\activate 
 pip install -r requirements.txt
-export OPENAI_API_KEY="..."
+#mac
+export OPENAI_API_KEY="..." 
 # optional
 export OPENAI_MODEL="gpt-4o-mini"
+#windows
+set OPEN_API_KEY="..."
 ```
 
 ## Input formats
