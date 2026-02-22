@@ -12,6 +12,7 @@ def generate(prompt: str) -> str:
     api_key = os.getenv("OPENAI_API_KEY", "").strip()
 
     # ✅ MOCK MODE (no key)
+    # new repo
     if not api_key:
         fake = {
             "glaucoma": "unknown",
